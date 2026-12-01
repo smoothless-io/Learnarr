@@ -20,11 +20,11 @@
     "db:generate": "drizzle-kit generate"
   },
   "dependencies": {
-    "@nuxtjs/i18n": "^10.6.0",
-    "better-auth": "^1.7.18",
-    "better-sqlite3": "^13.0.3",
+    "@nuxtjs/i18n": "^10.7.0",
+    "better-auth": "^1.7.29",
+    "better-sqlite3": "^13.2.0",
     "drizzle-orm": "^0.45.4",
-    "nuxt": "^4.6.4",
+    "nuxt": "^4.7.0",
     "vue": "^3.5.45",
     "vue-router": "^5.4.0",
     "web-push": "^3.6.7",
@@ -32,13 +32,13 @@
   },
   "devDependencies": {
     "@types/better-sqlite3": "^9.6.0",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/web-push": "^3.6.4",
     "drizzle-kit": "^0.31.11",
-    "oxlint": "^1.93.0",
-    "prettier": "^3.9.10",
+    "oxlint": "^1.95.0",
+    "prettier": "^3.10.1",
     "typescript": "^5.9.3",
-    "vitest": "^5.1.0",
+    "vitest": "^5.1.2",
     "vue-tsc": "^3.3.14"
   }
 }
