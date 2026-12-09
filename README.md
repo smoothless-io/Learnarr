@@ -23,6 +23,12 @@ asks the AI provider you choose for the words worth learning. You go through the
 ones you want, and study them as flashcards built around the real lines you'll hear. Study in the app on
 your phone, or send the cards to Anki.
 
+<p align="center">
+  <img src="docs/screenshots/today.jpg" alt="Today: cards to study and how much of each episode you understand" width="250">
+  <img src="docs/screenshots/study-question.jpg" alt="A flashcard built around the real line from the episode" width="250">
+  <img src="docs/screenshots/study-answer.jpg" alt="The same card with its translation and review buttons" width="250">
+</p>
+
 > **Status:** early (v0.4). It works end to end, and there will be rough edges.
 > The [wiki](https://learnarr.org/wiki/) covers install, setup and how it all works.
 
