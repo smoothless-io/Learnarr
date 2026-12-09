@@ -23,7 +23,7 @@ asks the AI provider you choose for the words worth learning. You go through the
 ones you want, and study them as flashcards built around the real lines you'll hear. Study in the app on
 your phone, or send the cards to Anki.
 
-> **Status:** early (v0.3). It works end to end, and there will be rough edges.
+> **Status:** early (v0.4). It works end to end, and there will be rough edges.
 > The [wiki](https://learnarr.org/wiki/) covers install, setup and how it all works.
 
 ## Features
